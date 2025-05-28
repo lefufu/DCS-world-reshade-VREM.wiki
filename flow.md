@@ -1,1 +1,1 @@
-global view of flow: ![flow](https://github.com/lefufu/DCS-world-reshade-VREM/blob/main/documentation/VREM%20sequence.jpg)
+global view of flow: [![flow](https://github.com/lefufu/DCS-world-reshade-VREM/blob/main/documentation/VREM%20sequence.jpg)](https://github.com/lefufu/DCS-world-reshade-VREM/wiki/flow)
